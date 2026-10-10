@@ -14,7 +14,7 @@
   <p>
     <img alt="Release 1.1.0" src="https://img.shields.io/badge/release-1.1.0-0ea5e9">
     <img alt="Java 25" src="https://img.shields.io/badge/Java-25-f59e0b?logo=openjdk">
-    <img alt="Minecraft 26.2" src="https://img.shields.io/badge/Minecraft-26.2-62b47a">
+    <img alt="Minecraft 26.3" src="https://img.shields.io/badge/Minecraft-26.3-62b47a">
   </p>
 </div>
 
@@ -32,7 +32,7 @@
 ## Requirements
 
 - Java 25
-- Paper, Purpur or Folia 26.2
+- Paper, Purpur or Folia 26.3
 
 No economy, proxy or database server is required. mChat, mBans and PlaceholderAPI may be installed independently; mReports works without them.
 

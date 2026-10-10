@@ -19,7 +19,7 @@ public final class UpdateChecker {
     private void check() {
         String project = plugin.getConfig().getString("updates.modrinth-project-id", "ZRybXlNb");
         try (HttpClient client = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(5)).build()) {
-            URI uri = URI.create("https://api.modrinth.com/v2/project/" + project + "/version?loaders=%5B%22paper%22%5D&game_versions=%5B%2226.2%22%5D");
+            URI uri = URI.create("https://api.modrinth.com/v2/project/" + project + "/version?loaders=%5B%22paper%22%5D&game_versions=%5B%2226.3%22%5D");
             HttpRequest request = HttpRequest.newBuilder(uri).timeout(Duration.ofSeconds(8))
                     .header("User-Agent", "miklires/mReports/" + plugin.getPluginMeta().getVersion()).GET().build();
             HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());

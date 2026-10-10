@@ -1,7 +1,7 @@
 name: mReports
 version: ${version}
 main: io.github.miklires.mreports.MReportsPlugin
-api-version: '26.2'
+api-version: '26.3'
 author: miklires
 description: Auditable player reports, evidence snapshots, and moderation workflows
 folia-supported: true
