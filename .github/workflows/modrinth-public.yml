@@ -16,8 +16,8 @@ jobs:
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
           PROJECT_NAME: mReports
-          VERSION_NUMBER: 1.1.0
-          JAR_PATH: build/libs/mReports-1.1.0.jar
+          VERSION_NUMBER: 1.1.1
+          JAR_PATH: build/libs/mReports-1.1.1.jar
           SOURCE_URL: https://github.com/miklires/mReports
           SUMMARY: Reliable player report queues, staff workflows, audit history, and retention controls.
           CATEGORIES: '["management","utility"]'
