@@ -21,7 +21,7 @@ tasks {
     jar { archiveClassifier.set("plain") }
     shadowJar { archiveClassifier.set(""); archiveFileName.set("mReports-${project.version}.jar"); relocate("org.bstats", "io.github.miklires.mreports.libs.bstats") }
     build { dependsOn(shadowJar) }
-    processResources { filesMatching("plugin.yml") { expand("version" to project.version) } }
+    processResources { inputs.property("pluginVersion", project.version.toString()); filesMatching("plugin.yml") { expand("version" to project.version) } }
     test { useJUnitPlatform() }
 }
 modrinth {
