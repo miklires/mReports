@@ -12,7 +12,7 @@
     <a href="https://discord.gg/pes25cnWKy"><img alt="Discord" src="https://img.shields.io/badge/Discord-support-5865F2?logo=discord&logoColor=white"></a>
   </p>
   <p>
-    <img alt="Release 1.1.1" src="https://img.shields.io/badge/release-1.1.1-0ea5e9">
+    <img alt="Release 1.1.2" src="https://img.shields.io/badge/release-1.1.2-0ea5e9">
     <img alt="Java 25" src="https://img.shields.io/badge/Java-25-f59e0b?logo=openjdk">
     <img alt="Minecraft 26.3" src="https://img.shields.io/badge/Minecraft-26.3-62b47a">
   </p>
@@ -38,7 +38,7 @@ No economy, proxy or database server is required. mChat, mBans and PlaceholderAP
 
 ## Quick start
 
-1. Put `mReports-1.1.1.jar` in `plugins/` and start the server.
+1. Put `mReports-1.1.2.jar` in `plugins/` and start the server.
 2. Review `plugins/mReports/config.yml`. The generated defaults are ready to use.
 3. Grant `mreports.staff` to moderators and `mreports.notify` to staff who should receive new-report alerts.
 4. Players can run `/report <player>`; moderators open `/reports`.
@@ -85,7 +85,7 @@ Other plugins can obtain `MReportsApi` from Bukkit's Services Manager to submit,
 ./gradlew clean build
 ```
 
-The distributable JAR is `build/libs/mReports-1.1.1.jar`; the separate API artifact is in `api/build/libs`.
+The distributable JAR is `build/libs/mReports-1.1.2.jar`; the separate API artifact is in `api/build/libs`.
 
 [Report an issue](https://github.com/miklires/mReports/issues) · [View source](https://github.com/miklires/mReports) · [Join Discord](https://discord.gg/pes25cnWKy)
 

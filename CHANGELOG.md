@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 - 2026-12-18
+
+- Keep the configured report cooldown after the rolling rate window expires.
+- Built and tested against the stable Paper API for Minecraft 26.3.
+
 ## 1.1.1 - 2026-10-10
 
 - Added Minecraft 26.3 compatibility and verified the clean build and automated test suite against Paper API 26.3.

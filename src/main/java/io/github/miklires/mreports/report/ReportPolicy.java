@@ -32,21 +32,22 @@ public final class ReportPolicy {
     }
     public Result validate(UUID reporter, UUID target, boolean exempt) { return validate(reporter, target, exempt, false); }
     private void cleanup(Instant now) {
-        Instant cutoff = now.minus(rateWindow);
+        Instant cutoff = now.minus(cooldown.compareTo(rateWindow) > 0 ? cooldown : rateWindow);
         submissions.entrySet().removeIf(entry -> entry.getValue().expired(cutoff));
     }
     private final class Window {
         private final ArrayDeque<Instant> attempts = new ArrayDeque<>();
+        private Instant lastAllowed;
         private synchronized Result validate(Instant now) {
             Instant cutoff = now.minus(rateWindow);
             while (!attempts.isEmpty() && !attempts.getFirst().isAfter(cutoff)) attempts.removeFirst();
-            Instant previous = attempts.peekLast();
-            if (previous != null && previous.plus(cooldown).isAfter(now)) return Result.COOLDOWN;
+            if (lastAllowed != null && lastAllowed.plus(cooldown).isAfter(now)) return Result.COOLDOWN;
             if (attempts.size() >= maximumReports) return Result.RATE_LIMIT;
             attempts.addLast(now);
+            lastAllowed = now;
             return Result.ALLOWED;
         }
-        private synchronized boolean expired(Instant cutoff) { return attempts.isEmpty() || !attempts.getLast().isAfter(cutoff); }
+        private synchronized boolean expired(Instant cutoff) { return lastAllowed == null || !lastAllowed.isAfter(cutoff); }
     }
     public enum Result { ALLOWED, SELF_REPORT, TARGET_EXEMPT, COOLDOWN, RATE_LIMIT }
 }

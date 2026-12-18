@@ -4,12 +4,12 @@ plugins {
     id("com.modrinth.minotaur") version "2.9.0"
 }
 group = "io.github.miklires"
-version = "1.1.1"
+version = "1.1.2"
 java { toolchain.languageVersion.set(JavaLanguageVersion.of(25)) }
 repositories { mavenCentral(); maven("https://repo.papermc.io/repository/maven-public/") }
 dependencies {
     implementation(project(":api"))
-    compileOnly("io.papermc.paper:paper-api:26.3.build.169-beta")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.277-stable")
     compileOnly("com.h2database:h2:2.3.232")
     implementation("org.bstats:bstats-bukkit:3.1.0")
     testImplementation(platform("org.junit:junit-bom:5.11.4"))
