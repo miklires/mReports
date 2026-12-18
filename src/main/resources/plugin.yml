@@ -1,10 +1,10 @@
 name: mReports
 version: ${version}
 main: io.github.miklires.mreports.MReportsPlugin
-api-version: '26.3'
+api-version: '26.4.1'
 author: miklires
 description: Auditable player reports, evidence snapshots, and moderation workflows
-folia-supported: true
+folia-supported: false
 softdepend: [mChat, mBans, PlaceholderAPI]
 libraries:
   - com.h2database:h2:2.3.232
