@@ -13,7 +13,6 @@ import io.github.miklires.mreports.storage.ReportRepository;
 import io.github.miklires.mreports.util.PluginScheduler;
 import io.github.miklires.mreports.update.UpdateChecker;
 import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
-import org.bstats.bukkit.Metrics;
 import org.bukkit.plugin.ServicePriority;
 import org.bukkit.plugin.java.JavaPlugin;
 
@@ -52,8 +51,6 @@ public final class MReportsPlugin extends JavaPlugin {
                 if (error != null) getLogger().warning("Could not purge expired reports: " + error.getMessage());
                 else if (count > 0) getLogger().info("Purged " + count + " expired report(s)");
             });
-            int id = Math.max(0, getConfig().getInt("metrics.bstats-id", 0));
-            if (getConfig().getBoolean("metrics.enabled", true) && id > 0) new Metrics(this, id);
             new UpdateChecker(this).start();
             getLogger().info("mReports " + getPluginMeta().getVersion() + " is ready");
         } catch (RuntimeException exception) {

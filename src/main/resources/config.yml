@@ -27,10 +27,6 @@ discord:
   enabled: false
   # Only HTTPS discord.com/discordapp.com /api/webhooks URLs are accepted.
   webhook-url: ""
-metrics:
-  # Disabled until a public bStats project ID is assigned.
-  enabled: false
-  bstats-id: 0
 updates:
   # Checks Modrinth without downloading or installing files automatically.
   enabled: true

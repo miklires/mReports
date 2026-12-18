@@ -27,7 +27,7 @@
 - Bounded recent-chat evidence captured when a report is accepted; commands and unrelated player data are not recorded.
 - Optional Discord webhook events with strict HTTPS host validation, timeouts, bounded pending requests and disabled mentions.
 - English interface by default; switch to Russian with `language: ru_RU`.
-- Paper, Purpur and Folia scheduling support, public Bukkit Services API and a non-invasive Modrinth update check.
+- Paper, Purpur and Folia scheduling support and a public Bukkit Services API.
 
 ## Requirements
 
@@ -69,9 +69,9 @@ Additional permissions are `mreports.notify`, `mreports.exempt`, and `mreports.b
 
 The default categories are `CHEATING`, `CHAT`, `TEAMING`, `GRIEFING`, and `OTHER`. Up to 32 unique categories are supported. Submission length, cooldown, duplicate window, rolling report limit, closed-report retention and all evidence memory bounds are configurable.
 
-Discord delivery is off by default. Set `discord.enabled: true` and provide a Discord HTTPS `/api/webhooks/...` URL. The URL is never printed to logs. Update checks only report that a newer Modrinth version exists; they never download or install files.
+Discord delivery is off by default. Set `discord.enabled: true` and provide a Discord HTTPS `/api/webhooks/...` URL. The URL is never printed to logs.
 
-Metrics remain disabled until mReports receives its own public bStats project ID.
+The plugin does not send usage metrics or automatically check for new versions.
 
 ## Storage and privacy
 
@@ -90,3 +90,7 @@ The distributable JAR is `build/libs/mReports-1.1.2.jar`; the separate API artif
 [Report an issue](https://github.com/miklires/mReports/issues) · [View source](https://github.com/miklires/mReports) · [Join Discord](https://discord.gg/pes25cnWKy)
 
 Licensed under the MIT License.
+
+## Update checks
+
+The optional update check reads public Modrinth release metadata. It does not send server statistics or install updates. To turn it off, set `updates.enabled: false`.
